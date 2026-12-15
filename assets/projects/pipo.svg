@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="214" viewBox="0 0 400 214" role="img" aria-labelledby="t d">
+<title id="t">PIPO Voice Assistant</title>
+<desc id="d">Local-first assistant in English and Hindi: on-device Whisper speech recognition, LLM tool calling and safe, confirmed desktop automation. Built with Python, faster-whisper, LLM tool calling.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1530"/><stop offset="1" stop-color="#0A0F1F"/></linearGradient>
+<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#C084FC" stop-opacity=".18"/><stop offset=".6" stop-color="#C084FC" stop-opacity="0"/></radialGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C084FC"/><stop offset="1" stop-color="#C084FC" stop-opacity="0"/></linearGradient>
+<clipPath id="f"><rect width="400" height="214" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#f)">
+<rect width="400" height="214" fill="url(#bg)"/>
+<rect width="400" height="214" fill="url(#glow)"/>
+<rect width="400" height="3" fill="url(#bar)"/>
+<text x="24" y="38" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#C084FC">VOICE AI · RESEARCH</text>
+<rect x="285" y="22" width="91" height="22" rx="11" fill="#C084FC" fill-opacity=".1" stroke="#C084FC" stroke-opacity=".5"/>
+<circle cx="297" cy="33" r="3" fill="#C084FC"/>
+<text x="306" y="37.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing=".6" fill="#C084FC">IEEE 2025</text>
+<text x="23" y="76" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="700" fill="#F1F5F9">PIPO Voice Assistant</text>
+<text x="24" y="104" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8">Local-first assistant in English and Hindi:</text>
+<text x="24" y="123" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8">on-device Whisper speech recognition, LLM tool</text>
+<text x="24" y="142" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8">calling and safe, confirmed desktop automation.</text>
+<rect x="24" y="170" width="59" height="24" rx="6" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".1"/>
+<text x="53.5" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" fill="#CBD5E1">Python</text>
+<rect x="91" y="170" width="115" height="24" rx="6" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".1"/>
+<text x="148.5" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" fill="#CBD5E1">faster-whisper</text>
+<rect x="214" y="170" width="128" height="24" rx="6" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".1"/>
+<text x="278.0" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" fill="#CBD5E1">LLM tool calling</text>
+</g>
+<rect x=".5" y=".5" width="399" height="213" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
+</svg>

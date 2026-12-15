@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="214" viewBox="0 0 400 214" role="img" aria-labelledby="t d">
+<title id="t">MediBot v2</title>
+<desc id="d">Health-information assistant over ~5,500 NIH and CDC articles: hybrid pgvector + full-text search, cited answers and rule-based emergency checks. Built with FastAPI, Next.js, pgvector, RAG, Docker.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1530"/><stop offset="1" stop-color="#0A0F1F"/></linearGradient>
+<radialGradient id="glow" cx="1" cy="0" r="1"><stop offset="0" stop-color="#34D399" stop-opacity=".18"/><stop offset=".6" stop-color="#34D399" stop-opacity="0"/></radialGradient>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></linearGradient>
+<clipPath id="f"><rect width="400" height="214" rx="14"/></clipPath>
+</defs>
+<g clip-path="url(#f)">
+<rect width="400" height="214" fill="url(#bg)"/>
+<rect width="400" height="214" fill="url(#glow)"/>
+<rect width="400" height="3" fill="url(#bar)"/>
+<text x="24" y="38" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#34D399">RAG · HEALTHCARE</text>
+<rect x="321" y="22" width="55" height="22" rx="11" fill="#34D399" fill-opacity=".1" stroke="#34D399" stroke-opacity=".5"/>
+<circle cx="333" cy="33" r="3" fill="#34D399"/>
+<text x="342" y="37.5" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing=".6" fill="#34D399">LIVE</text>
+<text x="23" y="76" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="700" fill="#F1F5F9">MediBot v2</text>
+<text x="24" y="104" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8">Health-information assistant over ~5,500 NIH and</text>
+<text x="24" y="123" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8">CDC articles: hybrid pgvector + full-text search,</text>
+<text x="24" y="142" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8">cited answers and rule-based emergency checks.</text>
+<rect x="24" y="170" width="66" height="24" rx="6" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".1"/>
+<text x="57.0" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" fill="#CBD5E1">FastAPI</text>
+<rect x="98" y="170" width="66" height="24" rx="6" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".1"/>
+<text x="131.0" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" fill="#CBD5E1">Next.js</text>
+<rect x="172" y="170" width="73" height="24" rx="6" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".1"/>
+<text x="208.5" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" fill="#CBD5E1">pgvector</text>
+<rect x="253" y="170" width="39" height="24" rx="6" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".1"/>
+<text x="272.5" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" fill="#CBD5E1">RAG</text>
+<rect x="300" y="170" width="59" height="24" rx="6" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".1"/>
+<text x="329.5" y="186" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" fill="#CBD5E1">Docker</text>
+</g>
+<rect x=".5" y=".5" width="399" height="213" rx="13.5" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
+</svg>

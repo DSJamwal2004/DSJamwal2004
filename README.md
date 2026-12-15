@@ -1,206 +1,87 @@
 <div align="center">
 
-# Hey, I'm Devansh Singh Jamwal 👋
+<img src="assets/banner.svg" width="100%" alt="Devansh Singh Jamwal — AI Engineer, Full-Stack Developer, Backend and GenAI" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0078D4&center=true&vCenter=true&width=600&lines=AI+Engineer+%7C+RAG+%26+Agents;Building+Scalable+GenAI+Systems;LLMs+%7C+MLOps+%7C+Production+ML)](https://git.io/typing-svg)
-
-**B.Tech CSE (AI/ML) @ VIT Bhopal** · CGPA **8.97**  
-RAG Systems · AI Agents · LangChain · Production ML
-
-[![Email](https://img.shields.io/badge/Email-dsjamwal29@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dsjamwal29@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Devansh%20Singh%20Jamwal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devansh-singh-jamwal-11044629b/)
-[![GitHub](https://img.shields.io/badge/GitHub-DSJamwal2004-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DSJamwal2004)
-[![Portfolio](https://img.shields.io/badge/Instagram-@devanshjamwal__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/devanshjamwal_)
+<a href="mailto:dsjamwal29@gmail.com"><img src="https://img.shields.io/badge/Email-dsjamwal29%40gmail.com-0B1020?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=0B1020&color=1E293B" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/devansh-singh-jamwal-11044629b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1020?style=for-the-badge&logo=linkedin&logoColor=818CF8&labelColor=0B1020&color=1E293B" alt="LinkedIn" /></a>
+<a href="https://github.com/DSJamwal2004/Resume/blob/main/Dj_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-0B1020?style=for-the-badge&logo=readdotcv&logoColor=C084FC&labelColor=0B1020&color=1E293B" alt="Résumé (PDF)" /></a>
 
 </div>
 
----
+## About me
 
-## About Me
+I build AI products end to end: retrieval pipelines and LLM tool calling, and the APIs, databases and interfaces around them. My recent work is about making AI systems **trustworthy**. That means answers grounded in cited sources, model findings checked against evidence, risky actions gated behind confirmation, and docs that say plainly what has been verified and what hasn't.
 
-I'm an **AI Engineer** specialized in building **production-grade RAG systems**, **multi-agent architectures**, and **scalable GenAI applications**. With a focus on real-world problems, I optimize for accuracy, latency, and cost—not just demos.
+- 🎓 **B.Tech CSE (AI/ML)** at VIT Bhopal University, 2023–2027 · CGPA 8.97
+- 🧠 **Interests:** Generative AI & RAG · AI agents · machine learning · backend engineering · applied research
+- 🛠️ **Languages:** Python · TypeScript · C++ · SQL
+- 🤝 **Open to:** roles and collaborations in GenAI, ML engineering and backend development
 
-- 🔭 **Currently:** IBM Summer Intern (Generative AI) · building enterprise RAG pipelines  
-- 🧠 **Expertise:** LangChain · FAISS · RAG · Multi-agent AI · LLM optimization  
-- 🚀 **Recent Win:** Reduced token usage by **22%** while improving accuracy **15%** via prompt engineering  
-- 📊 **SIH Finalist:** Top **45** among 950+ teams (Smart India Hackathon 2025)  
-- 📄 **Published:** PIPO Voice Assistant at **IEEE Global AI Summit 2025** (92% accuracy)  
-- 🎯 **Focus:** Systems that work in production, not just in notebooks
+<img src="assets/divider.svg" width="100%" alt="" />
 
----
-
-## 🌟 Key Achievements
-
-| Achievement | Details |
-|---|---|
-| 💡 **RAG Optimization** | Increased retrieval precision by **18%** via embeddings re-ranking |
-| 🔧 **LLM Fine-tuning** | **27%** improvement in response reliability using IBM Watsonx.ai |
-| 🎯 **Medical AI** | MediBot with **92%+ routing accuracy** (F1: 0.91) using RAG + transformers |
-| ⚡ **Voice Assistant** | PIPO with **<1.2s latency** across STT + NLP + TTS pipeline |
-| 🏆 **SIH 2025** | Internal Round Finalist — CropSure Agritech Solution |
-| 📚 **Certifications** | IBM Cloud · Microsoft Azure DP-900 · Oracle Data Science |
-
----
-
-## 🚀 Featured Projects
-
-### [ROJGAR-Boat](https://github.com/DSJamwal2004) — AI-Powered Job Matching Platform
-> Full-stack hiring platform with AI match scoring & geo-based discovery for workers & employers.
-
-**Tech:** Python · FastAPI · MongoDB · GeoJSON · JWT · Vercel + Render
-
-- 🗺️ Geo-based job discovery with **GPS filters** (2km / 5km / 10km radius)  
-- 🤖 **4-mode AI sorting** (match score, distance, salary, newest)  
-- 🔐 Role-based access control with JWT auth across **6+ REST APIs**  
-- 📱 Application workflow management (Pending → Accepted → Rejected states)  
-
-[![Repo](https://img.shields.io/badge/Code-ROJGAR--Boat-181717?style=flat-square&logo=github)](https://github.com/DSJamwal2004)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-10B981?style=flat-square&logo=vercel)](https://rojgar-boat.vercel.app)
-
----
-
-### [PIPO — AI Voice Assistant](https://github.com/DSJamwal2004) 
-> Multilingual voice assistant for real-time task automation with sub-second response latency.
-
-**Tech:** Python · BERT · SpaCy · GPT-2 · ASR/TTS · FastAPI · IEEE Published
-
-- 🎤 **<1.2s latency** on STT → NLP → TTS pipeline  
-- 🌍 **10+ command categories** with 92% recognition accuracy  
-- 🔄 Multimodal NLP stack for intent classification & system operations  
-- 📝 **Published at IEEE Global AI Summit 2025** · DOI: 10.1109/AISummit66170.2025.11411619  
-
-[![Repo](https://img.shields.io/badge/Code-PIPO-181717?style=flat-square&logo=github)](https://github.com/DSJamwal2004)
-[![Paper](https://img.shields.io/badge/Paper-IEEE-blue?style=flat-square)](https://ieeexplore.ieee.org/document/11411619)
-
----
-
-### [MediBot — RAG Medical Chatbot](https://github.com/DSJamwal2004)
-> Production medical triage chatbot combining RAG retrieval with transformer-based classification.
-
-**Tech:** LangChain · FAISS · Hugging Face Transformers · RAG · Streamlit
-
-- 🏥 **Medical triage classification** with 92%+ accuracy (F1-score: 0.91)  
-- 📚 **RAG pipeline** for grounded, context-driven responses  
-- 🔍 End-to-end ingestion → embedding → retrieval → reasoning  
-- 🚀 Deployed with Streamlit UI for inference demo  
-
-[![Repo](https://img.shields.io/badge/Code-MediBot-181717?style=flat-square&logo=github)](https://github.com/DSJamwal2004)
-
----
-
-## 💼 Experience
-
-**IBM India Pvt. Ltd.** — *Generative AI Intern*  
-**May 2025 – Jul 2025** · Remote
-
-> Building enterprise-grade GenAI pipelines with focus on reliability & cost optimization
-
-- 🎯 **Reliability:** Implemented RAG pipelines on IBM Watsonx.ai with **27% improvement** in response reliability  
-- 🚀 **Retrieval:** Optimized embeddings & re-ranking, increasing precision by **18%**  
-- 💰 **Efficiency:** Reduced token usage by **22%** & latency by **15%** via prompt engineering  
-- 🏗️ **Delivery:** Shipped 2 end-to-end production apps (ingestion → indexing → retrieval → UI)  
-
----
-
-## 🛠 Tech Stack
-
-### 🧠 AI / ML & LLMs
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=python&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-Vector_Search-FF6F00?style=flat-square)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Transformers](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-
-### ⚙️ Backend & APIs
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-### ☁️ Cloud & MLOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![IBM Cloud](https://img.shields.io/badge/IBM_Cloud-0F62FE?style=flat-square&logo=ibm&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white)
-![CI/CD](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-
-### 🗄️ Databases & Search
-![MongoDB](https://img.shields.io/badge/MongoDB-4ea94b?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-### 🎨 Frontend & Tools
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
----
-
-## 📊 Impact & Metrics
-
-```
-RAG Pipeline Improvements          LLM Optimization Results
-├─ Retrieval Precision: +18%       ├─ Response Reliability: +27%
-├─ Embedding Quality: Enhanced     ├─ Token Reduction: 22%
-└─ Latency: Optimized             └─ Latency Improvement: 15%
-
-AI Model Performance               Voice Assistant Metrics
-├─ MediBot F1-Score: 0.91          ├─ Command Recognition: 92%
-├─ Medical Triage Accuracy: 92%+   ├─ Response Latency: <1.2s
-└─ Classification: Production-Ready└─ Languages Supported: 10+
-```
-
----
-
-## 🏅 Certifications & Recognition
-
-| Certification | Issuer | Status |
-|---|---|---|
-| **IBM Cloud Generative AI** | IBM | ✅ Verified |
-| **Microsoft Azure DP-900** | Microsoft | ✅ Verified |
-| **Oracle Certified Data Science** | Oracle | ✅ Verified |
-| **Smart India Hackathon 2025** | Govt. of India | 🏆 Finalist (Top 45/950+) |
-| **IEEE Global AI Summit 2025** | IEEE | 📄 Published |
-
----
-
-## 🌱 What I'm Learning
-
-- 🔬 Advanced **LLM orchestration** & system design  
-- 🎯 Fine-tuning strategies for domain-specific models  
-- 📊 Building with real users (not just benchmarks)  
-- 🚀 Scaling AI systems (reliability, cost, latency trade-offs)  
-- 🤝 Multi-agent autonomous systems & supervision patterns  
-
----
-
-## 🎯 Let's Connect
-
-💬 **Looking for:**
-- Opportunities in RAG, AI agents & production ML  
-- Collaborations on open-source GenAI projects  
-- Hackathons & applied AI research  
-
-📍 **Location:** Jammu, Jammu & Kashmir, India  
-📧 **Email:** dsjamwal29@gmail.com  
-🔗 **LinkedIn:** [Devansh Singh Jamwal](https://www.linkedin.com/in/devansh-singh-jamwal-11044629b/)  
-💻 **GitHub:** [@DSJamwal2004](https://github.com/DSJamwal2004)  
-
----
+## Featured work
 
 <div align="center">
 
-### 💡 *"I build AI systems that work in production — optimized for accuracy, latency, and real-world impact."*
+<a href="https://github.com/DSJamwal2004/PR-Pilot"><img src="assets/projects/pr-pilot.svg" width="400" alt="PR-Pilot: self-hosted AI pull-request reviewer (FastAPI, LangGraph, PostgreSQL)" /></a>
+<a href="https://github.com/DSJamwal2004/ai-medibot-v2"><img src="assets/projects/medibot.svg" width="400" alt="MediBot v2: RAG health-information assistant with cited answers (FastAPI, Next.js, pgvector)" /></a>
+<a href="https://github.com/DSJamwal2004/PIPO-AI-VOICE-ASSISTTANT"><img src="assets/projects/pipo.svg" width="400" alt="PIPO: local-first English and Hindi voice assistant, published at IEEE Global AI Summit 2025" /></a>
+<a href="https://github.com/DSJamwal2004/college-discovery"><img src="assets/projects/admitiq.svg" width="400" alt="AdmitIQ: Indian college discovery on sourced, verifiable data (Next.js, Prisma, PostgreSQL)" /></a>
+<a href="https://github.com/DSJamwal2004/Traffic_Vision_AI"><img src="assets/projects/traffic-vision.svg" width="400" alt="Traffic Vision AI: traffic monitoring and ML forecasting control room (React, FastAPI, scikit-learn)" /></a>
+<a href="https://github.com/DSJamwal2004/rojgar-boat"><img src="assets/projects/rojgar-boat.svg" width="400" alt="ROJGAR Boat: marketplace connecting local workers with nearby jobs (React, Express, MongoDB)" /></a>
 
-[![GitHub followers](https://img.shields.io/github/followers/DSJamwal2004?style=social)](https://github.com/DSJamwal2004)
-[![LinkedIn](https://img.shields.io/badge/Follow-LinkedIn-blue?style=social&logo=linkedin)](https://www.linkedin.com/in/devansh-singh-jamwal-11044629b/)
+<sub>Click a card to open the repository.</sub><br />
+**Try them live:** [MediBot](https://medibot-v23.vercel.app) · [AdmitIQ](https://college-discovery-roan.vercel.app/) · [Traffic Vision AI](https://traffic-vision-ai-green.vercel.app) · [ROJGAR Boat](https://rojgar-boat.vercel.app)<br />
+<sub>Free-tier hosting: the first request after a while can take up to a minute to wake the backend.</sub>
+
+</div>
+
+<details>
+<summary><b>More projects</b></summary>
+<br />
+
+| Project | What it is | Stack |
+|---|---|---|
+| [ES-Quant-Research](https://github.com/DSJamwal2004/ES-Quant-Research) | Leakage-controlled backtesting platform for systematic futures strategies, with walk-forward meta-labeling and data-provenance checks | Python · FastAPI · scikit-learn · Next.js |
+| [VoiceX](https://github.com/DSJamwal2004/VoiceX) · [live](https://voice-x-liart.vercel.app/) | Voice-first shopping list in English, Spanish and Hindi, with a deterministic offline command parser | React · TypeScript · Web Speech API |
+| [Redrob Ranker](https://github.com/DSJamwal2004/redrob-ranker) · [demo](https://dsjamwal2004.github.io/redrob-ranker/demo/) | Hybrid semantic, structured and behavioural candidate ranking for a data and AI challenge | Python · FAISS · Sentence Transformers |
+| [AI Money Mentor](https://github.com/DSJamwal2004/ai-money-mentor) · [live](https://ai-money-mentor-sooty.vercel.app) | GenAI personal-finance mentor (ET GenAI Hackathon finalist) | React · Vite · Tailwind |
+| [Waste Classifier](https://github.com/DSJamwal2004/waste-classifier) | Six-class waste image classifier, ResNet18 transfer learning on TrashNet (92.6% validation accuracy) | PyTorch · Streamlit |
+| [MayaCardio Pipeline](https://github.com/DSJamwal2004/mayacardio-pipeline) | Edge-to-cloud biosignal telemetry pipeline built for zero data loss across power cuts | Python · SQLite (WAL) · TCP streaming |
+
+</details>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Experience & highlights
+
+**IBM India: Generative AI Intern** · *May – Jul 2025* · [code](https://github.com/DSJamwal2004/IBM-MEDIBOT)<br />
+Built RAG pipelines on IBM watsonx.ai and IBM Cloud. Improved response reliability by 27% and retrieval precision by 18% through better embeddings and re-ranking, and cut token usage by 22% with prompt and context-window tuning. Delivered two end-to-end apps, including a medical-triage chatbot.
+
+| | |
+|---|---|
+| 📄 **Publication** | *PIPO: AI-Based Voice Assistant*, IEEE Global AI Summit 2025 · [doi:10.1109/AISummit66170.2025.11411619](https://ieeexplore.ieee.org/document/11411619) |
+| 🏆 **ET GenAI Hackathon** | Finalist: top 40 teams among 54,000+ participants (AI Money Mentor) |
+| 🏆 **Smart India Hackathon 2025** | Internal-round finalist: top 45 of 950+ teams; led a team of six (CropSure) |
+| 📜 **Certifications** | IBM Cloud · Microsoft Azure Data Fundamentals (DP-900) · Oracle Certified Data Science Professional |
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## Tech stack
+
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,cpp,ts,js&theme=dark" height="40" alt="Python, C++, TypeScript, JavaScript" /> |
+| **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" height="40" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" /><br /><sub>LangChain · LangGraph · Hugging Face Transformers · FAISS · pgvector · Whisper · RAG and prompt engineering</sub> |
+| **Backend & data** | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,mongodb,prisma&theme=dark" height="40" alt="FastAPI, Node.js, Express, PostgreSQL, MongoDB, Prisma" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" height="40" alt="React, Next.js, Tailwind CSS" /> |
+| **Cloud & DevOps** | <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,azure,vercel,git&theme=dark" height="40" alt="Docker, GitHub Actions, AWS, Azure, Vercel, Git" /><br /><sub>IBM Cloud · watsonx.ai · Render</sub> |
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+
+**Let's build something reliable.** I'm always happy to talk about GenAI, RAG, ML engineering or backend systems.<br />
+📍 Jammu, India · ✉️ [dsjamwal29@gmail.com](mailto:dsjamwal29@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/devansh-singh-jamwal-11044629b/)
 
 </div>
