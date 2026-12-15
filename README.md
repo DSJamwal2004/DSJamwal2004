@@ -12,7 +12,7 @@
 
 I build AI products end to end: retrieval pipelines and LLM tool calling, and the APIs, databases and interfaces around them. My recent work is about making AI systems **trustworthy**. That means answers grounded in cited sources, model findings checked against evidence, risky actions gated behind confirmation, and docs that say plainly what has been verified and what hasn't.
 
-- 🎓 **B.Tech CSE (AI/ML)** at VIT Bhopal University, 2023–2027 · CGPA 8.97
+- 🎓 **B.Tech CSE (AI/ML)** at VIT Bhopal University, 2023–2027 · CGPA 9.01
 - 🧠 **Interests:** Generative AI & RAG · AI agents · machine learning · backend engineering · applied research
 - 🛠️ **Languages:** Python · TypeScript · C++ · SQL
 - 🤝 **Open to:** roles and collaborations in GenAI, ML engineering and backend development
@@ -27,7 +27,7 @@ I build AI products end to end: retrieval pipelines and LLM tool calling, and th
 <a href="https://github.com/DSJamwal2004/ai-medibot-v2"><img src="assets/projects/medibot.svg" width="400" alt="MediBot v2: RAG health-information assistant with cited answers (FastAPI, Next.js, pgvector)" /></a>
 <a href="https://github.com/DSJamwal2004/PIPO-AI-VOICE-ASSISTTANT"><img src="assets/projects/pipo.svg" width="400" alt="PIPO: local-first English and Hindi voice assistant, published at IEEE Global AI Summit 2025" /></a>
 <a href="https://github.com/DSJamwal2004/college-discovery"><img src="assets/projects/admitiq.svg" width="400" alt="AdmitIQ: Indian college discovery on sourced, verifiable data (Next.js, Prisma, PostgreSQL)" /></a>
-<a href="https://github.com/DSJamwal2004/Traffic_Vision_AI"><img src="assets/projects/traffic-vision.svg" width="400" alt="Traffic Vision AI: traffic monitoring and ML forecasting control room (React, FastAPI, scikit-learn)" /></a>
+<a href="https://github.com/DSJamwal2004/Traffic_Vision_AI"><img src="assets/projects/traffic-vision.svg" width="400" alt="Traffic Vision AI: traffic monitoring and ML forecasting control room built during the Infosys Springboard AI internship (React, FastAPI, scikit-learn)" /></a>
 <a href="https://github.com/DSJamwal2004/rojgar-boat"><img src="assets/projects/rojgar-boat.svg" width="400" alt="ROJGAR Boat: marketplace connecting local workers with nearby jobs (React, Express, MongoDB)" /></a>
 
 <sub>Click a card to open the repository.</sub><br />
@@ -55,15 +55,16 @@ I build AI products end to end: retrieval pipelines and LLM tool calling, and th
 
 ## Experience & highlights
 
-**IBM India: Generative AI Intern** · *May – Jul 2025* · [code](https://github.com/DSJamwal2004/IBM-MEDIBOT)<br />
-Built RAG pipelines on IBM watsonx.ai and IBM Cloud. Improved response reliability by 27% and retrieval precision by 18% through better embeddings and re-ranking, and cut token usage by 22% with prompt and context-window tuning. Delivered two end-to-end apps, including a medical-triage chatbot.
+**Infosys Springboard: AI Intern** · *Jul – Sep 2026* · [Traffic Vision AI](https://github.com/DSJamwal2004/Traffic_Vision_AI)<br />
+Built Traffic Vision AI, an AI-powered traffic prediction and congestion-management platform for 20 road segments in Pune. Trained Random Forest models that forecast speed, volume and congestion 15, 30 and 60 minutes ahead and decline to forecast when recent readings are incomplete. Implemented alerts that raise, escalate and auto-resolve, plus route comparison from live speeds. Shipped it with React, FastAPI and PostgreSQL, tested with pytest, Vitest and Playwright in GitHub Actions, and deployed it on Vercel and Render.
 
 | | |
 |---|---|
-| 📄 **Publication** | *PIPO: AI-Based Voice Assistant*, IEEE Global AI Summit 2025 · [doi:10.1109/AISummit66170.2025.11411619](https://ieeexplore.ieee.org/document/11411619) |
+| 📄 **Publication** | Co-author, *PIPO: AI-Based Voice Assistant*, IEEE Global AI Summit 2025 · [doi:10.1109/AISummit66170.2025.11411619](https://ieeexplore.ieee.org/document/11411619) |
 | 🏆 **ET GenAI Hackathon** | Finalist: top 40 teams among 54,000+ participants (AI Money Mentor) |
 | 🏆 **Smart India Hackathon 2025** | Internal-round finalist: top 45 of 950+ teams; led a team of six (CropSure) |
-| 📜 **Certifications** | IBM Cloud · Microsoft Azure Data Fundamentals (DP-900) · Oracle Certified Data Science Professional |
+| 🎓 **IBM Industrial Internship** | Summer 2025 Generative AI programme; earned the *GenAI using IBM Watsonx* certificate |
+| 📜 **Certifications** | Microsoft Azure Data Fundamentals (DP-900) · OCI 2025 Certified Data Science Professional (Oracle) |
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
