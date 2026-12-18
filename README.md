@@ -2,6 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Devansh Singh Jamwal — AI Engineer, Full-Stack Developer, Backend and GenAI" />
 
+<a href="https://portfolio-flax-eight-b0kpn5cgsf.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-0B1020?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMkRENEJGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iMTAiLz48cGF0aCBkPSJNMiAxMmgyMCIvPjxwYXRoIGQ9Ik0xMiAyYTE1LjMgMTUuMyAwIDAgMSA0IDEwIDE1LjMgMTUuMyAwIDAgMS00IDEwIDE1LjMgMTUuMyAwIDAgMS00LTEwIDE1LjMgMTUuMyAwIDAgMSA0LTEweiIvPjwvc3ZnPg%3D%3D&labelColor=0B1020&color=1E293B" alt="Portfolio website" /></a>
 <a href="mailto:dsjamwal29@gmail.com"><img src="https://img.shields.io/badge/Email-dsjamwal29%40gmail.com-0B1020?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=0B1020&color=1E293B" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/devansh-singh-jamwal-11044629b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1020?style=for-the-badge&logo=linkedin&logoColor=818CF8&labelColor=0B1020&color=1E293B" alt="LinkedIn" /></a>
 <a href="https://github.com/DSJamwal2004/Resume/blob/main/Dj_Resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-0B1020?style=for-the-badge&logo=readdotcv&logoColor=C084FC&labelColor=0B1020&color=1E293B" alt="Résumé (PDF)" /></a>
